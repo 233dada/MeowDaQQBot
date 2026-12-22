@@ -1,0 +1,35 @@
+name: "Bug 反馈"
+description: "遇到bug? 使用这个模板来反馈"
+labels: ["bug"]
+title: "[Bug] 输入issue标题 不输入会被关闭"
+body:
+  - type: textarea
+    id: bug-description
+    attributes:
+      label: "描述你遇到的问题"
+      description: 简单描述你遇到的问题
+      placeholder: "简单描述你遇到的问题"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "相关指令, 参数及群号"
+      description: 输入你使用的指令及其参数, 如果有必要可以输入群号.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "预期的行为"
+      description: 简单描述你期待修复后的指令行为
+      placeholder: "简单描述你期待修复后的效果"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: "上下文截图"
+      description: 请上传上下文截图以便更好的排查, 在上传完成之前点击提交将不会显示图片
+    validations:
+      required: false
